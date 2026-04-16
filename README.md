@@ -1,6 +1,6 @@
 # Hi, I'm Muneeza 👋
 
-🎓 BSCS Student (4th Semester)  
+🎓 BSCS Student   
 📍 Bahria University, Karachi Campus  
 
 ---
