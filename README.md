@@ -32,7 +32,8 @@ Currently, I am improving my skills in Data Structures, Software Engineering, an
 
 ## 🚀 Projects
 - Eye Clinic Management System (Java, OOP, MySQL)
-- (More projects coming soon...)
+- Emergency Response and Traffic Aware Management System
+- Bank Networking System 
 
 ---
 
